@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMECompass | Sign Up</title>
+    <meta name="description" content="SMECompass helps Malaysian SMEs assess digital readiness, close digital gaps and track progress.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f1b18'/%3E%3Cpath d='M16 6l4 10-4 10-4-10z' fill='%23fff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styling.css">
+</head>
+<body data-page="signup" data-auth="public">
+<div class="auth-body">
+            <div class="auth-card">
+                <div class="auth-photo" role="img" aria-label="Kuala Lumpur city skyline">
+                    <div class="auth-caption">
+                        <p>Welcome to the community.<br>Sign up to explore</p>
+                        <div class="auth-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+                    </div>
+                </div>
+                <div class="auth-form">
+                    <a class="brand" href="index.html">SMECompass</a>
+                    <h1>Sign Up</h1>
+                    <p class="lead">Create your account to get started</p>
+                    <div id="form-alert" role="alert"></div>
+                    <form id="signup-form" novalidate>
+                        <div class="form-2">
+                            <div class="field">
+                                <label for="firstname">First Name</label>
+                                <input id="firstname" autocomplete="given-name" placeholder="John" required>
+                                <div class="err-msg" id="firstname-err"></div>
+                            </div>
+                            <div class="field">
+                                <label for="lastname">Last Name</label>
+                                <input id="lastname" autocomplete="family-name" placeholder="Doe" required>
+                                <div class="err-msg" id="lastname-err"></div>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" autocomplete="email" placeholder="yourbusiness@email.com" required>
+                            <div class="err-msg" id="email-err"></div>
+                        </div>
+                        <div class="field">
+                            <label for="password">Password</label>
+                            <div class="pw-wrap">
+                                <input type="password" id="password" autocomplete="new-password" placeholder="Create a password" required aria-describedby="pw-rules">
+                                <button type="button" data-toggle="password" aria-pressed="false">Show</button>
+                            </div>
+                            <ul class="pw-rules" id="pw-rules" aria-live="polite"><li data-rule="len">8+ characters</li><li data-rule="special">1 special character</li></ul>
+                            <div class="err-msg" id="password-err"></div>
+                        </div>
+                        <div class="field">
+                            <label for="confirm">Confirm Password</label>
+                            <input type="password" id="confirm" autocomplete="new-password" placeholder="Re-enter your password" required>
+                            <div class="err-msg" id="confirm-err"></div>
+                        </div>
+                        <div class="field">
+                            <label class="check"><input type="checkbox" id="terms"> I agree to the&nbsp;<a href="help.html#terms" style="font-weight:600">Terms and Conditions</a></label>
+                            <div class="err-msg" id="terms-err"></div>
+                        </div>
+                        <button type="submit" class="btn btn-block">Create Account</button>
+                    </form>
+                    <p class="auth-alt">Already have an account? <a href="login.html">Sign in</a></p>
+                </div>
+            </div>
+</div>
+<div class="toast-region" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
